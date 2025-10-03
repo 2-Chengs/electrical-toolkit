@@ -59,7 +59,7 @@ export function PlugLayoutCalculator() {
             className="w-4 h-4 rounded border-gray-300"
           />
           <Label htmlFor="isolated" className="cursor-pointer">
-            Isolated wall (≥35")
+            Isolated wall (≥35&quot;)
           </Label>
         </div>
 
@@ -71,7 +71,7 @@ export function PlugLayoutCalculator() {
               </div>
               {result.plugsNeeded > 1 && (
                 <div className="text-sm mt-1 text-muted-foreground">
-                  Maximum {result.spacing.toFixed(1)}' spacing
+                  Maximum {result.spacing.toFixed(1)}&apos; spacing
                 </div>
               )}
             </div>
@@ -88,9 +88,9 @@ export function PlugLayoutCalculator() {
 
         <div className="mt-4 p-3 bg-blue-50 dark:bg-blue-950 rounded text-sm space-y-1">
           <p className="font-medium">CEC Requirements:</p>
-          <p className="text-muted-foreground">• Maximum 6' from wall corner</p>
-          <p className="text-muted-foreground">• Maximum 12' between receptacles</p>
-          <p className="text-muted-foreground">• Isolated walls ≥35" require a receptacle</p>
+          <p className="text-muted-foreground">• Maximum 6&apos; from wall corner</p>
+          <p className="text-muted-foreground">• Maximum 12&apos; between receptacles</p>
+          <p className="text-muted-foreground">• Isolated walls ≥35&quot; require a receptacle</p>
         </div>
       </CardContent>
     </Card>

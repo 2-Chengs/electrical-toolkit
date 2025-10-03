@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
-import { calculateTankAmperage, getRecommendedCircuit } from "@/lib/electrical-calcs";
+import { getRecommendedCircuit } from "@/lib/electrical-calcs";
 
 export function HotWaterCalculator() {
   const [gallons, setGallons] = useState<string>("");
